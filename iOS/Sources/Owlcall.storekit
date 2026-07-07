@@ -1,0 +1,42 @@
+{
+  "identifier" : "Owlcall",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_locale" : "en_US"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "OWLCALLGROUP",
+      "localizations" : [],
+      "name" : "Owl Call Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "1.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "owlcall_pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Audio note attachment and species checklist",
+              "displayName" : "Owl Call Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.shimondeitel.owlcall.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Owl Call Pro Monthly",
+          "subscriptionGroupID" : "OWLCALLGROUP",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
